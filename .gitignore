@@ -1,0 +1,11 @@
+.env.ps1
+__pycache__/
+*.pyc
+*.log
+proxy-test-*.csv
+context.local.md
+chat_history.json
+sessions.json
+sessions.json.tmp
+worktrees/
+codex-remote-*.patch
